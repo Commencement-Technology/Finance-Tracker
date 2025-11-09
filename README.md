@@ -1,4 +1,4 @@
-# React Native Wallet App
+# Finance Tracker App
 
 A *personal finance tracking app* built using *React Native (Expo), **Node.js, and **PostgreSQL*.  
 It helps users manage income and expenses with live balance updates and secure authentication.
